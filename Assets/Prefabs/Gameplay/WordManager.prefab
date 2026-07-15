@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8793714543325533159
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3615750642526095960}
+  - component: {fileID: 2215673481876885768}
+  - component: {fileID: 5976608552940820866}
+  - component: {fileID: 4898385712011273839}
+  m_Layer: 0
+  m_Name: WordManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3615750642526095960
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8793714543325533159}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2215673481876885768
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8793714543325533159}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6b60c3911d07014694d6de6a20685c2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_playerGo: {fileID: 0}
+--- !u!114 &5976608552940820866
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8793714543325533159}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e2574084d90ccc48829e16e96b62c1d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  itemRaretyTable: {fileID: 11400000, guid: 4a3f5cacd8302a941a77159426a6d633, type: 2}
+  itemTypeTable: {fileID: 11400000, guid: e88c5d8397b80d04facf944c0decc47e, type: 2}
+  itemWeaponTable: {fileID: 11400000, guid: 755d53a96b0c9bc40b4e14d9b779bfc2, type: 2}
+  itemArmorTable: {fileID: 11400000, guid: 3d44ec43819416c4193a1e6b51c95401, type: 2}
+  itemStatNumberTable: {fileID: 11400000, guid: 37dd5b05686bf834b8f69004074b887c, type: 2}
+  itemStatTable: {fileID: 11400000, guid: 1aa50c7cb7dd782439a78b79099ef94a, type: 2}
+--- !u!114 &4898385712011273839
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8793714543325533159}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b360d95e2ee6394189c333c2629b7d0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_itemInterfaceUI: {fileID: 0}
